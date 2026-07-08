@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="glassmorphism" data-mode="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>RagBrix — Building Intelligent Businesses with AI</title>
+  <meta name="description" content="RagBrix helps businesses automate operations, build intelligent AI agents, create modern websites, and streamline workflows through practical AI solutions that save time, reduce costs, and accelerate growth.">
+  <meta name="keywords" content="AI agency, AI automation, AI agents, workflow automation, AI consulting, web development, RagBrix">
+  <meta name="author" content="RagBrix">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="RagBrix — Building Intelligent Businesses with AI">
+  <meta property="og:description" content="Transform your business with AI solutions that actually work. AI agents, workflow automation, and modern web development.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RagBrix — Building Intelligent Businesses with AI">
+  <meta name="twitter:description" content="Transform your business with AI solutions that actually work.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="image.png">
+
+  <!-- Preload Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Inline theme init to prevent flash -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('ragbrix-theme') || 'glassmorphism';
+      var m = localStorage.getItem('ragbrix-mode') || (window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('data-mode', m);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Background Glows -->
+  <div class="bg-glow" aria-hidden="true">
+    <div class="glow-orb"></div>
+    <div class="glow-orb"></div>
+  </div>
+
+
+  <!-- ================================
+       THEME SWITCHER BAR
+       ================================ -->
+  <div class="theme-bar" role="toolbar" aria-label="Theme switcher">
+    <div class="theme-bar-inner">
+      <div class="theme-buttons" role="radiogroup" aria-label="Select theme">
+        <div class="theme-indicator" aria-hidden="true"></div>
+        <button class="theme-btn active" data-theme="glassmorphism" role="radio" aria-checked="true" tabindex="0">Glassmorphism</button>
+        <button class="theme-btn" data-theme="neumorphism" role="radio" aria-checked="false" tabindex="-1">Neumorphism</button>
+        <button class="theme-btn" data-theme="claymorphism" role="radio" aria-checked="false" tabindex="-1">Claymorphism</button>
+        <button class="theme-btn" data-theme="neo-brutalism" role="radio" aria-checked="false" tabindex="-1">Neo-Brutalism</button>
+        <button class="theme-btn" data-theme="minimalism" role="radio" aria-checked="false" tabindex="-1">Minimalism</button>
+        <button class="theme-btn" data-theme="aurora" role="radio" aria-checked="false" tabindex="-1">Aurora UI</button>
+      </div>
+      <div class="theme-bar-divider" aria-hidden="true"></div>
+      <button class="showcase-toggle" aria-pressed="false" aria-label="Toggle auto-showcase mode">
+        <span class="showcase-dot"></span>
+        <span class="showcase-label">Auto</span>
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ================================
+       NAVBAR
+       ================================ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-inner">
+
+      <!-- Logo -->
+      <a href="#" class="navbar-logo" aria-label="RagBrix home">
+        <img src="image.png" alt="RagBrix" width="120" height="32">
+      </a>
+
+      <!-- Links -->
+      <div class="navbar-links">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Actions -->
+      <div class="navbar-actions">
+        <!-- Dark Mode Toggle -->
+        <button class="mode-toggle" aria-label="Toggle dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <!-- CTA -->
+        <a href="#contact" class="btn btn-primary nav-cta">
+          Book a Free Consultation
+        </a>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ================================
+       MOBILE MENU
+       ================================ -->
+  <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <button class="mobile-menu-close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <a href="#" class="mobile-nav-link">Home</a>
+    <a href="#services" class="mobile-nav-link">Services</a>
+    <a href="#solutions" class="mobile-nav-link">Solutions</a>
+    <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+    <a href="#process" class="mobile-nav-link">Process</a>
+    <a href="#pricing" class="mobile-nav-link">Pricing</a>
+    <a href="#blog" class="mobile-nav-link">Blog</a>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="#contact" class="btn btn-primary" style="margin-top:16px;">Book a Free Consultation</a>
+  </div>
+
+
+  <!-- ================================
+       MAIN CONTENT
+       ================================ -->
+  <main id="main">
+
+
+    <!-- ================================
+         HERO SECTION
+         ================================ -->
+    <section class="hero section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Left: Content -->
+          <div class="hero-content reveal-left">
+            <div class="hero-badge">
+              <span class="badge">
+                <span class="badge-dot"></span>
+                Trusted by Growing Businesses
+              </span>
+            </div>
+            <h1>Transform Your Business with AI That Actually Works</h1>
+            <p class="hero-subtitle">RagBrix helps businesses automate operations, build intelligent AI agents, create modern websites, and streamline workflows through practical AI solutions that save time, reduce costs, and accelerate growth.</p>
+            <div class="hero-ctas">
+              <a href="#contact" class="btn btn-primary">
+                Book a Free Consultation
+                <span class="btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </span>
+              </a>
+              <a href="#services" class="btn btn-secondary">
+                View Our Services
+              </a>
+            </div>
+            <div class="hero-social-proof">
+              <div class="avatars">
+                <div class="avatar">A</div>
+                <div class="avatar">P</div>
+                <div class="avatar">R</div>
+              </div>
+              <span>Helping startups and businesses adopt AI with confidence.</span>
+            </div>
+          </div>
+
+          <!-- Right: Video Orb -->
+          <div class="hero-visual reveal-right">
+            <div class="hero-video-wrapper float">
+              <video class="hero-video" autoplay loop muted playsinline preload="auto">
+                <source src="https://future.co/images/homepage/glassy-orb/orb-purple.webm" type="video/webm">
+              </video>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         CLIENT LOGOS
+         ================================ -->
+    <section class="client-logos" aria-label="Trusted by companies">
+      <div class="container">
+        <div class="logos-strip reveal">
+          <!-- Placeholder SVG logos -->
+          <div class="logo-item">
+            <svg viewBox="0 0 120 30" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="18" height="18" rx="4"/><text x="26" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="13">Company One</text></svg>
+          </div>
+          <div class="logo-item">
+            <svg viewBox="0 0 120 30" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="15" r="9"/><text x="26" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="13">Company Two</text></svg>
+          </div>
+          <div class="logo-item">
+            <svg viewBox="0 0 130 30" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="11,3 20,27 2,27"/><text x="26" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="13">Company Three</text></svg>
+          </div>
+          <div class="logo-item">
+            <svg viewBox="0 0 120 30" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="11,3 19,10 19,22 11,28 3,22 3,10"/><text x="26" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="13">Company Four</text></svg>
+          </div>
+          <div class="logo-item">
+            <svg viewBox="0 0 120 30" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="10" height="18" rx="2"/><rect x="14" y="10" width="6" height="14" rx="2"/><text x="26" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="13">Company Five</text></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         ABOUT
+         ================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">About Us</span>
+          <h2>We Build AI Solutions That Solve Real Business Problems</h2>
+        </div>
+        <div class="about-content reveal">
+          <p>At RagBrix, we believe Artificial Intelligence should simplify work—not complicate it.</p>
+          <p>We help startups, agencies, and enterprises automate repetitive tasks, improve customer experiences, and build scalable digital products using modern AI technologies.</p>
+          <p>From AI voice agents to workflow automation and custom web applications, we create solutions designed to deliver measurable business value.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         SERVICES
+         ================================ -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            Our Services
+          </span>
+          <h2>What We Do</h2>
+          <p>End-to-end AI solutions designed to transform how your business operates.</p>
+        </div>
+        <div class="services-grid">
+
+          <!-- Service 1: AI Voice Agents -->
+          <div class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+            </div>
+            <span class="card-label">24/7 Voice Automation</span>
+            <h3>AI Voice Agents</h3>
+            <p>AI-powered voice assistants that answer calls, qualify leads, schedule appointments, and handle customer conversations around the clock.</p>
+          </div>
+
+          <!-- Service 2: AI Chat Agents -->
+          <div class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <span class="card-label">Conversational AI</span>
+            <h3>AI Chat Agents</h3>
+            <p>Intelligent chatbots for websites, WhatsApp, social media, and internal platforms that provide instant, human-like customer interactions.</p>
+          </div>
+
+          <!-- Service 3: AI Workflow Automation -->
+          <div class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            </div>
+            <span class="card-label">Business Automation</span>
+            <h3>AI Workflow Automation</h3>
+            <p>Automate repetitive business processes using AI, APIs, and workflow platforms like n8n, Make, Zapier, and custom Python solutions.</p>
+          </div>
+
+          <!-- Service 4: AI Customer Support -->
+          <div class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0z"/></svg>
+            </div>
+            <span class="card-label">Support Automation</span>
+            <h3>AI Customer Support</h3>
+            <p>Reduce response times with AI-powered customer support systems that resolve queries, manage tickets, and seamlessly transfer conversations to human agents when needed.</p>
+          </div>
+
+          <!-- Service 5: Website Development -->
+          <div class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <span class="card-label">Modern Web Experiences</span>
+            <h3>Website Development</h3>
+            <p>Fast, responsive, SEO-friendly websites and web applications built using modern technologies and designed for performance and conversions.</p>
+          </div>
+
+          <!-- Service 6: AI Consulting -->
+          <div class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <span class="card-label">AI Strategy</span>
+            <h3>AI Consulting &amp; Audit</h3>
+            <p>Discover automation opportunities, assess AI readiness, and receive a practical implementation roadmap tailored to your business goals.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         FEATURES
+         ================================ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Why RagBrix</span>
+          <h2>Built for Results</h2>
+          <p>What makes our approach different.</p>
+        </div>
+        <div class="features-grid">
+          <div class="card feature-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>AI-Powered Solutions</h3>
+            <p>Build intelligent systems that automate repetitive work.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Custom Development</h3>
+            <p>Tailor-made AI and software solutions built around your business.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Fast Deployment</h3>
+            <p>Launch solutions quickly with modern development practices.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Secure &amp; Scalable</h3>
+            <p>Enterprise-grade architecture designed for growth.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Modern Technology</h3>
+            <p>Powered by today's leading AI and cloud technologies.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            </div>
+            <h3>Dedicated Support</h3>
+            <p>Continuous optimization and technical assistance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         SOLUTIONS
+         ================================ -->
+    <section class="section section-alt" id="solutions">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Solutions</span>
+          <h2>Solutions We Build</h2>
+          <p>Purpose-driven AI solutions for modern businesses.</p>
+        </div>
+        <div class="solutions-grid reveal">
+          <div class="solution-pill">Customer Support Automation</div>
+          <div class="solution-pill">Sales &amp; Lead Qualification</div>
+          <div class="solution-pill">AI Receptionists</div>
+          <div class="solution-pill">Document Processing</div>
+          <div class="solution-pill">Knowledge Base Assistants</div>
+          <div class="solution-pill">Internal Company AI</div>
+          <div class="solution-pill">Workflow Automation</div>
+          <div class="solution-pill">Custom AI Agents</div>
+          <div class="solution-pill">Website Modernization</div>
+          <div class="solution-pill">Business Process Optimization</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         INDUSTRIES
+         ================================ -->
+    <section class="section" id="industries">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Industries</span>
+          <h2>Industries We Serve</h2>
+          <p>AI solutions tailored for your industry.</p>
+        </div>
+        <div class="industries-grid">
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+            <h4>Startups</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+            <h4>Healthcare</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            <h4>Finance</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h4>Real Estate</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <h4>Education</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></div>
+            <h4>Legal</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+            <h4>E-Commerce</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+            <h4>Retail</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+            <h4>Hospitality</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+            <h4>Logistics</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/></svg></div>
+            <h4>Manufacturing</h4>
+          </div>
+          <div class="card industry-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg></div>
+            <h4>Professional Services</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         PORTFOLIO
+         ================================ -->
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Portfolio</span>
+          <h2>Our Work</h2>
+          <p>Selected projects showcasing our expertise.</p>
+        </div>
+        <div class="portfolio-grid">
+
+          <div class="card portfolio-card reveal">
+            <div class="portfolio-thumbnail">
+              <svg class="portfolio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+            </div>
+            <span class="portfolio-business">Healthcare</span>
+            <h3>AI Voice Receptionist</h3>
+            <div class="portfolio-tags">
+              <span class="tag">Voice AI</span>
+              <span class="tag">Automation</span>
+              <span class="tag">OpenAI</span>
+            </div>
+          </div>
+
+          <div class="card portfolio-card reveal">
+            <div class="portfolio-thumbnail">
+              <svg class="portfolio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <span class="portfolio-business">E-Commerce</span>
+            <h3>Customer Support Chatbot</h3>
+            <div class="portfolio-tags">
+              <span class="tag">Chatbot</span>
+              <span class="tag">Support</span>
+              <span class="tag">AI</span>
+            </div>
+          </div>
+
+          <div class="card portfolio-card reveal">
+            <div class="portfolio-thumbnail">
+              <svg class="portfolio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+            </div>
+            <span class="portfolio-business">Sales</span>
+            <h3>CRM Workflow Automation</h3>
+            <div class="portfolio-tags">
+              <span class="tag">Automation</span>
+              <span class="tag">CRM</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+
+          <div class="card portfolio-card reveal">
+            <div class="portfolio-thumbnail">
+              <svg class="portfolio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <span class="portfolio-business">Corporate</span>
+            <h3>Company Website</h3>
+            <div class="portfolio-tags">
+              <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">SEO</span>
+            </div>
+          </div>
+
+          <div class="card portfolio-card reveal">
+            <div class="portfolio-thumbnail">
+              <svg class="portfolio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <span class="portfolio-business">Education</span>
+            <h3>AI Knowledge Assistant</h3>
+            <div class="portfolio-tags">
+              <span class="tag">RAG</span>
+              <span class="tag">LLM</span>
+              <span class="tag">Vector Database</span>
+            </div>
+          </div>
+
+          <div class="card portfolio-card reveal">
+            <div class="portfolio-thumbnail">
+              <svg class="portfolio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <span class="portfolio-business">Analytics</span>
+            <h3>Business Dashboard</h3>
+            <div class="portfolio-tags">
+              <span class="tag">Dashboard</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Data</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         PROCESS
+         ================================ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our Process</span>
+          <h2>How We Work</h2>
+          <p>A proven process that delivers results at every step.</p>
+        </div>
+        <div class="process-timeline">
+          <div class="process-step reveal">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h3>Discovery</h3>
+              <p>Understanding your business goals and current workflow.</p>
+            </div>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h3>Strategy</h3>
+              <p>Identifying AI opportunities and planning the solution.</p>
+            </div>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h3>Design</h3>
+              <p>Creating user-focused experiences and system architecture.</p>
+            </div>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <h3>Development</h3>
+              <p>Building reliable AI solutions and web applications.</p>
+            </div>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">05</div>
+            <div class="step-content">
+              <h3>Testing</h3>
+              <p>Ensuring quality, performance, and security.</p>
+            </div>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">06</div>
+            <div class="step-content">
+              <h3>Deployment</h3>
+              <p>Launching your solution with complete support.</p>
+            </div>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">07</div>
+            <div class="step-content">
+              <h3>Optimization</h3>
+              <p>Continuous improvements based on business growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         TECHNOLOGY STACK
+         ================================ -->
+    <section class="section section-alt" id="tech">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Technology</span>
+          <h2>Our Technology Stack</h2>
+          <p>Powered by modern tools and platforms.</p>
+        </div>
+        <div class="tech-grid">
+          <div class="card tech-category reveal">
+            <h4>Artificial Intelligence</h4>
+            <div class="tech-list">
+              <span class="tech-tag">OpenAI</span>
+              <span class="tech-tag">Claude</span>
+              <span class="tech-tag">Gemini</span>
+              <span class="tech-tag">LangChain</span>
+              <span class="tech-tag">CrewAI</span>
+              <span class="tech-tag">AutoGen</span>
+              <span class="tech-tag">Prompt Engineering</span>
+              <span class="tech-tag">RAG</span>
+              <span class="tech-tag">Vector Databases</span>
+              <span class="tech-tag">Voice AI</span>
+            </div>
+          </div>
+          <div class="card tech-category reveal">
+            <h4>Frontend</h4>
+            <div class="tech-list">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Framer Motion</span>
+            </div>
+          </div>
+          <div class="card tech-category reveal">
+            <h4>Backend</h4>
+            <div class="tech-list">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+          </div>
+          <div class="card tech-category reveal">
+            <h4>Databases</h4>
+            <div class="tech-list">
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+          </div>
+          <div class="card tech-category reveal">
+            <h4>Cloud &amp; DevOps</h4>
+            <div class="tech-list">
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">AWS</span>
+              <span class="tech-tag">Azure</span>
+              <span class="tech-tag">Google Cloud</span>
+              <span class="tech-tag">Vercel</span>
+              <span class="tech-tag">Render</span>
+              <span class="tech-tag">GitHub Actions</span>
+            </div>
+          </div>
+          <div class="card tech-category reveal">
+            <h4>Automation</h4>
+            <div class="tech-list">
+              <span class="tech-tag">n8n</span>
+              <span class="tech-tag">Make</span>
+              <span class="tech-tag">Zapier</span>
+              <span class="tech-tag">Webhooks</span>
+              <span class="tech-tag">API Integrations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         CASE STUDIES
+         ================================ -->
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Results</span>
+          <h2>Case Studies</h2>
+          <p>Real results from real projects.</p>
+        </div>
+        <div class="case-studies-grid">
+          <div class="card case-study-card reveal">
+            <div class="case-study-metric">80%</div>
+            <h3>Customer Support Automation</h3>
+            <p>Reduced response time by 80%</p>
+          </div>
+          <div class="card case-study-card reveal">
+            <div class="case-study-metric">3x</div>
+            <h3>AI Voice Receptionist</h3>
+            <p>Handled 3x more customer calls automatically</p>
+          </div>
+          <div class="card case-study-card reveal">
+            <div class="case-study-metric">60%</div>
+            <h3>Workflow Automation</h3>
+            <p>Reduced manual workload by 60%</p>
+          </div>
+          <div class="card case-study-card reveal">
+            <div class="case-study-metric">2x</div>
+            <h3>Website Modernization</h3>
+            <p>Improved website performance and user engagement</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         TESTIMONIALS
+         ================================ -->
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Testimonials</span>
+          <h2>What Our Clients Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="card testimonial-card reveal">
+            <p class="testimonial-quote">We reduced hours of repetitive work every week thanks to RagBrix.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AS</div>
+              <div class="testimonial-info">
+                <h4>Aarav Sharma</h4>
+                <p>Founder, Tech Startup</p>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial-card reveal">
+            <p class="testimonial-quote">The AI chatbot transformed the way we interact with customers.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">PM</div>
+              <div class="testimonial-info">
+                <h4>Priya Mehta</h4>
+                <p>Operations Manager, Retail Company</p>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial-card reveal">
+            <p class="testimonial-quote">Professional team, smooth delivery, and excellent support.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RV</div>
+              <div class="testimonial-info">
+                <h4>Rahul Verma</h4>
+                <p>Director, Consulting Firm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         PRICING
+         ================================ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Pricing</span>
+          <h2>Simple, Transparent Pricing</h2>
+          <p>Choose a plan that fits your needs.</p>
+        </div>
+        <div class="pricing-grid">
+
+          <div class="card pricing-card reveal">
+            <div class="pricing-tier">Starter</div>
+            <p class="pricing-desc">Perfect for small businesses starting with AI.</p>
+            <div class="pricing-price">Custom Pricing</div>
+            <a href="#contact" class="btn btn-secondary" style="width:100%;">Get Started</a>
+          </div>
+
+          <div class="card pricing-card featured reveal">
+            <span class="pricing-badge">Most Popular</span>
+            <div class="pricing-tier">Growth</div>
+            <p class="pricing-desc">Ideal for growing businesses requiring automation.</p>
+            <div class="pricing-price">Custom Pricing</div>
+            <a href="#contact" class="btn btn-primary" style="width:100%;">Get Started</a>
+          </div>
+
+          <div class="card pricing-card reveal">
+            <div class="pricing-tier">Enterprise</div>
+            <p class="pricing-desc">Tailored AI solutions for large organizations.</p>
+            <div class="pricing-price">Contact Sales</div>
+            <a href="#contact" class="btn btn-secondary" style="width:100%;">Contact Us</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         FAQ
+         ================================ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-wrapper reveal">
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              What services does RagBrix offer?
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="accordion-content" role="region">
+              <p>We provide AI agents, workflow automation, AI consulting, customer support automation, and website development.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              How long does a project take?
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="accordion-content" role="region">
+              <p>Project timelines depend on complexity, but most projects begin with a discovery session followed by an implementation roadmap.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              Can you integrate AI with our existing software?
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="accordion-content" role="region">
+              <p>Yes. We build custom integrations with CRMs, ERPs, APIs, and internal systems.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              Do you provide ongoing support?
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="accordion-content" role="region">
+              <p>Yes. We offer maintenance, monitoring, and continuous optimization.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              Which industries do you serve?
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="accordion-content" role="region">
+              <p>We work with businesses across multiple industries including healthcare, finance, education, retail, logistics, and technology.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         BLOG
+         ================================ -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Blog</span>
+          <h2>Latest Insights</h2>
+          <p>Thoughts on AI, automation, and building intelligent businesses.</p>
+        </div>
+        <div class="blog-grid">
+
+          <div class="card blog-card reveal">
+            <div class="blog-thumbnail">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.4;"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/></svg>
+            </div>
+            <span class="blog-category">Business Automation</span>
+            <h3>Getting Started with AI Automation</h3>
+            <span class="blog-date">June 2026</span>
+            <a href="#" class="read-more">
+              Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="card blog-card reveal">
+            <div class="blog-thumbnail">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.4;"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+            </div>
+            <span class="blog-category">Voice AI</span>
+            <h3>How AI Voice Agents Improve Customer Experience</h3>
+            <span class="blog-date">May 2026</span>
+            <a href="#" class="read-more">
+              Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="card blog-card reveal">
+            <div class="blog-thumbnail">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.4;"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/></svg>
+            </div>
+            <span class="blog-category">Automation</span>
+            <h3>The Complete Guide to AI Workflow Automation</h3>
+            <span class="blog-date">April 2026</span>
+            <a href="#" class="read-more">
+              Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="card blog-card reveal">
+            <div class="blog-thumbnail">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.4;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/></svg>
+            </div>
+            <span class="blog-category">Consulting</span>
+            <h3>Choosing the Right AI Solution for Your Business</h3>
+            <span class="blog-date">March 2026</span>
+            <a href="#" class="read-more">
+              Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="card blog-card reveal">
+            <div class="blog-thumbnail">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.4;"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <span class="blog-category">AI</span>
+            <h3>Future Trends in Artificial Intelligence</h3>
+            <span class="blog-date">February 2026</span>
+            <a href="#" class="read-more">
+              Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================
+         CONTACT
+         ================================ -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Contact</span>
+          <h2>Let's Build Something Intelligent Together</h2>
+          <p>Ready to transform your business with AI? Get in touch.</p>
+        </div>
+        <div class="contact-grid">
+
+          <!-- Contact Form -->
+          <form id="contact-form" class="contact-form card reveal-left">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" class="input-field" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="company">Company Name</label>
+                <input type="text" id="company" class="input-field" placeholder="Your company">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" class="input-field" placeholder="you@company.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="input-field" placeholder="+91 XXXXXXXXXX">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required</label>
+              <select id="service" class="input-field">
+                <option value="">Select a service</option>
+                <option value="ai-voice">AI Voice Agents</option>
+                <option value="ai-chat">AI Chat Agents</option>
+                <option value="automation">AI Workflow Automation</option>
+                <option value="support">AI Customer Support</option>
+                <option value="web">Website Development</option>
+                <option value="consulting">AI Consulting &amp; Audit</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Project Budget</label>
+              <select id="budget" class="input-field">
+                <option value="">Select budget range</option>
+                <option value="<5k">Under $5,000</option>
+                <option value="5k-15k">$5,000 – $15,000</option>
+                <option value="15k-50k">$15,000 – $50,000</option>
+                <option value="50k+">$50,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="input-field" placeholder="Tell us about your project..." rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Schedule a Free Consultation
+              <span class="btn-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </span>
+            </button>
+          </form>
+
+          <!-- Contact Info -->
+          <div class="contact-info reveal-right">
+            <h3>Get in Touch</h3>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:hello@ragbrix.com">hello@ragbrix.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 XXXXXXXXXX</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Location</h4>
+                <p>Bareilly, Uttar Pradesh, India</p>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="X (Twitter)">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ================================
+       FOOTER
+       ================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img src="image.png" alt="RagBrix" class="footer-logo" width="120" height="32">
+          <p>Building Intelligent Businesses with AI.</p>
+          <div class="social-links" style="margin-top:20px;">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="X (Twitter)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-column">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+          <h4 style="margin-top:24px;">Resources</h4>
+          <ul>
+            <li><a href="#blog">AI Blog</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#">Documentation</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-column">
+          <h4>Newsletter</h4>
+          <p style="font-size:0.875rem; color:var(--text-secondary); margin-bottom:12px;">Subscribe for AI insights, automation tips, and product updates.</p>
+          <form class="newsletter-form" onsubmit="return false;">
+            <input type="email" class="input-field" placeholder="Your email" aria-label="Email for newsletter">
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <span class="footer-copyright">&copy; 2026 RagBrix. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="js/themes.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/interactions.js"></script>
+
+</body>
+</html>

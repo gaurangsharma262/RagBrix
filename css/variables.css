@@ -1,0 +1,352 @@
+/* ================================================
+   RAGBRIX — Variables, Reset & Typography
+   Foundation design tokens for the theme system
+   ================================================ */
+
+/* Google Fonts — Fustat (headings) + Inter (body) */
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ================================================
+   CSS Reset
+   ================================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+  transition:
+    background-color var(--transition-slow),
+    color var(--transition-normal);
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-fast);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: inherit;
+  color: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  outline: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--text-on-accent);
+}
+
+/* ================================================
+   Root Design Tokens (Default: Glassmorphism Light)
+   ================================================ */
+:root {
+  /* ---- Fonts ---- */
+  --font-heading: 'Fustat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* ---- Accent Colors ---- */
+  --accent: #0084FF;
+  --accent-hover: #006AD4;
+  --accent-rgb: 0, 132, 255;
+  --accent-light: #E8F4FF;
+  --accent-glow: rgba(0, 132, 255, 0.35);
+  --accent-subtle: rgba(0, 132, 255, 0.08);
+
+  /* ---- Background ---- */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F8FAFC;
+  --bg-tertiary: #F1F5F9;
+  --bg-glass: rgba(255, 255, 255, 0.3);
+  --bg-glass-heavy: rgba(255, 255, 255, 0.5);
+
+  /* ---- Text ---- */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-on-accent: #FFFFFF;
+  --text-heading: #0F172A;
+
+  /* ---- Cards ---- */
+  --card-bg: rgba(255, 255, 255, 0.25);
+  --card-border: rgba(255, 255, 255, 0.4);
+  --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+  --card-hover-shadow: 0 16px 48px rgba(0, 0, 0, 0.1);
+  --card-radius: 20px;
+  --card-padding: 32px;
+  --card-blur: 20px;
+  --card-highlight: inset 0 1px 1px rgba(255, 255, 255, 0.4);
+
+  /* ---- Navbar ---- */
+  --nav-bg: rgba(255, 255, 255, 0.3);
+  --nav-border: 1px solid rgba(0, 0, 0, 0.1);
+  --nav-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --nav-blur: 50px;
+  --nav-highlight: inset 0px 4px 4px rgba(255, 255, 255, 0.25);
+  --nav-radius: 16px;
+
+  /* ---- Buttons ---- */
+  --btn-primary-bg: rgba(0, 132, 255, 0.85);
+  --btn-primary-text: #FFFFFF;
+  --btn-primary-shadow: 0 4px 16px rgba(0, 132, 255, 0.3);
+  --btn-primary-hover-bg: rgba(0, 132, 255, 1);
+  --btn-primary-highlight: inset 0px 4px 4px rgba(255, 255, 255, 0.35);
+  --btn-primary-blur: 2px;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-text: var(--accent);
+  --btn-secondary-border: 1.5px solid var(--accent);
+  --btn-radius: 16px;
+
+  /* ---- Inputs ---- */
+  --input-bg: rgba(255, 255, 255, 0.6);
+  --input-border: 1px solid rgba(0, 0, 0, 0.1);
+  --input-focus-border: 1px solid var(--accent);
+  --input-radius: 12px;
+  --input-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+  /* ---- Badges ---- */
+  --badge-bg: rgba(0, 132, 255, 0.1);
+  --badge-text: var(--accent);
+  --badge-border: 1px solid rgba(0, 132, 255, 0.2);
+  --badge-radius: 100px;
+
+  /* ---- Dividers ---- */
+  --divider: rgba(0, 0, 0, 0.06);
+
+  /* ---- Shadows ---- */
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 24px 64px rgba(0, 0, 0, 0.14);
+
+  /* ---- Borders ---- */
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-width: 1px;
+  --border-radius-xs: 6px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 16px;
+  --border-radius-xl: 24px;
+  --border-radius-2xl: 32px;
+  --border-radius-full: 9999px;
+
+  /* ---- Surface Effects ---- */
+  --surface-blur: 20px;
+  --surface-highlight: inset 0 1px 1px rgba(255, 255, 255, 0.3);
+
+  /* ---- Glow (Background Decoration) ---- */
+  --glow-1: #60B1FF;
+  --glow-2: #319AFF;
+  --glow-opacity: 0.15;
+
+  /* ---- Transitions ---- */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  --transition-theme: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Spacing Scale (4px base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---- Section Spacing ---- */
+  --section-gap: 120px;
+  --section-gap-inner: 64px;
+
+  /* ---- Container ---- */
+  --container-max: 1600px;
+  --container-padding: 80px;
+
+  /* ---- Z-Index Scale ---- */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-navbar: 500;
+  --z-theme-bar: 600;
+  --z-overlay: 900;
+  --z-modal: 1000;
+}
+
+/* ================================================
+   Typography Scale — Fluid with clamp()
+   ================================================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-heading);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  transition: color var(--transition-normal);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw + 0.5rem, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+h2 {
+  font-size: clamp(2rem, 3vw + 0.5rem, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 2vw + 0.25rem, 2rem);
+  font-weight: 700;
+}
+
+h4 {
+  font-size: clamp(1.25rem, 1.5vw + 0.25rem, 1.5rem);
+  font-weight: 600;
+}
+
+h5 {
+  font-size: clamp(1.1rem, 1vw + 0.25rem, 1.25rem);
+  font-weight: 600;
+}
+
+h6 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+p {
+  font-size: clamp(1rem, 0.5vw + 0.875rem, 1.125rem);
+  line-height: 1.7;
+  color: var(--text-secondary);
+  transition: color var(--transition-normal);
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+}
+
+/* ================================================
+   Scrollbar Styling
+   ================================================ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* ================================================
+   Reduced Motion
+   ================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ================================================
+   Skip Link (Accessibility)
+   ================================================ */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  z-index: var(--z-modal);
+  padding: 12px 24px;
+  background: var(--accent);
+  color: var(--text-on-accent);
+  border-radius: var(--border-radius-sm);
+  font-weight: 600;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* ================================================
+   Focus Visible
+   ================================================ */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
